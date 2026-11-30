@@ -1,0 +1,6 @@
+{
+  "name": "Barber Shop Central",
+  "description": "Aplicativo oficial da Barber Shop Central – Tradição, estilo e personalidade no Cabo de Santo Agostinho, Pernambuco.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
